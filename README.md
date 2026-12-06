@@ -1,6 +1,15 @@
 <p align="center"><img src="./assets/masthead.svg" width="100%" alt="It Works on My Oscilloscope — SERU247153"></p>
 
-> ***Abstract*** — 국립한밭대학교 정보통신공학과 3학년입니다. 수업 과제와 개인 프로젝트로 기판, FPGA, 운영체제, 엣지 AI 를 하나씩 직접 만들어 보고 있습니다. 지금까지 협대역 LoRa 송수신기 기판을 만들었고, FPGA 실습에서 에니그마 암호기를 Verilog 로 구현해 보드 동작까지 확인했고, 시스템 프로그래밍 과제로 미니 셸 seru_shell 을 만들었습니다. 다음 목표는 졸업작품인 Edge AI × LoRa 자재 계측 시스템입니다.
+> ***Abstract***
+>
+> ```text
+> SERU247153 · Mixed-Signal Undergraduate · Rev. 3 (3rd year)
+> FEATURES
+>   ■ PCB / RF   LoRa narrow-band transceiver ............ done
+>   ■ FPGA       Enigma cipher on Zynq-7020 .............. board tested
+>   ■ OS         seru_shell (fork · pipe · System V IPC) . done
+>   ■ Edge AI    capstone, Edge AI × LoRa ................ sampling…
+> ```
 
 <p align="center"><img src="./assets/ornament.svg" width="60%"></p>
 
