@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="34" viewBox="0 0 1200 34"><defs><filter id="g" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><style>.tw{animation:tw 3.4s ease-in-out infinite}.tw2{animation:tw 4.8s ease-in-out infinite 1.2s}
+@keyframes tw{0%,100%{opacity:.25}50%{opacity:1}}</style>
+<line x1="380" y1="17" x2="560" y2="17" stroke="#E8C27A" stroke-width="1"/><line x1="640" y1="17" x2="820" y2="17" stroke="#E8C27A" stroke-width="1"/>
+<circle cx="572" cy="17" r="2" fill="#E8C27A"/><circle cx="628" cy="17" r="2" fill="#E8C27A"/>
+<path d="M600 5Q600 17 612 17Q600 17 600 29Q600 17 588 17Q600 17 600 5Z" fill="#0B1838"/>
+</svg>

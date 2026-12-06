@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="400" viewBox="0 0 1000 400">
+<rect width="1000" height="400" rx="8" fill="#F7F9FC" stroke="#DCE3EE"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0B1838"/></marker><linearGradient id="lay" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0B1838"/><stop offset="1" stop-color="#13285A"/></linearGradient></defs>
+<rect x="80" y="30" width="300" height="62" rx="4" fill="url(#lay)"/>
+<rect x="80" y="30" width="6" height="62" rx="2" fill="#E8C27A"/>
+<text x="100" y="57" font-family="'Iowan Old Style','Palatino Linotype','Book Antiqua',Palatino,Georgia,'Times New Roman',serif" font-size="20" fill="#FFFFFF">Edge AI</text>
+<text x="100" y="78" font-family="'Iowan Old Style','Palatino Linotype','Book Antiqua',Palatino,Georgia,'Times New Roman',serif" font-size="14" font-style="italic" fill="#BFD6F5">vision on the node</text>
+<text x="66" y="67" text-anchor="end" font-family="'Iowan Old Style','Palatino Linotype','Book Antiqua',Palatino,Georgia,'Times New Roman',serif" font-size="16" font-style="italic" fill="#0B1838">L4</text>
+<rect x="80" y="110" width="300" height="62" rx="4" fill="url(#lay)"/>
+<rect x="80" y="110" width="6" height="62" rx="2" fill="#E8C27A"/>
+<text x="100" y="137" font-family="'Iowan Old Style','Palatino Linotype','Book Antiqua',Palatino,Georgia,'Times New Roman',serif" font-size="20" fill="#FFFFFF">Operating System</text>
+<text x="100" y="158" font-family="'Iowan Old Style','Palatino Linotype','Book Antiqua',Palatino,Georgia,'Times New Roman',serif" font-size="14" font-style="italic" fill="#BFD6F5">process · IPC · syscall</text>
+<text x="66" y="147" text-anchor="end" font-family="'Iowan Old Style','Palatino Linotype','Book Antiqua',Palatino,Georgia,'Times New Roman',serif" font-size="16" font-style="italic" fill="#0B1838">L3</text>
+<rect x="80" y="190" width="300" height="62" rx="4" fill="url(#lay)"/>
+<rect x="80" y="190" width="6" height="62" rx="2" fill="#E8C27A"/>
+<text x="100" y="217" font-family="'Iowan Old Style','Palatino Linotype','Book Antiqua',Palatino,Georgia,'Times New Roman',serif" font-size="20" fill="#FFFFFF">Digital Logic</text>
+<text x="100" y="238" font-family="'Iowan Old Style','Palatino Linotype','Book Antiqua',Palatino,Georgia,'Times New Roman',serif" font-size="14" font-style="italic" fill="#BFD6F5">FSM · matrix scan</text>
+<text x="66" y="227" text-anchor="end" font-family="'Iowan Old Style','Palatino Linotype','Book Antiqua',Palatino,Georgia,'Times New Roman',serif" font-size="16" font-style="italic" fill="#0B1838">L2</text>
+<rect x="80" y="270" width="300" height="62" rx="4" fill="url(#lay)"/>
+<rect x="80" y="270" width="6" height="62" rx="2" fill="#E8C27A"/>
+<text x="100" y="297" font-family="'Iowan Old Style','Palatino Linotype','Book Antiqua',Palatino,Georgia,'Times New Roman',serif" font-size="20" fill="#FFFFFF">PCB / RF</text>
+<text x="100" y="318" font-family="'Iowan Old Style','Palatino Linotype','Book Antiqua',Palatino,Georgia,'Times New Roman',serif" font-size="14" font-style="italic" fill="#BFD6F5">schematic · gerber · LoRa</text>
+<text x="66" y="307" text-anchor="end" font-family="'Iowan Old Style','Palatino Linotype','Book Antiqua',Palatino,Georgia,'Times New Roman',serif" font-size="16" font-style="italic" fill="#0B1838">L1</text>
+<rect x="570" y="35" width="360" height="52" rx="4" fill="#FFFFFF" stroke="#E8C27A" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="586" y="57" font-family="'Iowan Old Style','Palatino Linotype','Book Antiqua',Palatino,Georgia,'Times New Roman',serif" font-size="17" fill="#0B1838">(a) Edge AI × LoRa</text>
+<text x="586" y="76" font-family="'Iowan Old Style','Palatino Linotype','Book Antiqua',Palatino,Georgia,'Times New Roman',serif" font-size="13.5" font-style="italic" fill="#5B6680">capstone — in preparation</text>
+<path d="M570 61.0 C475 61.0 475 61.0 383 61.0" fill="none" stroke="#0B1838" stroke-width="1" opacity=".75" marker-end="url(#a)"/>
+<path d="M570 61.0 C475 61.0 475 301.0 383 301.0" fill="none" stroke="#0B1838" stroke-width="1" opacity=".75" marker-end="url(#a)"/>
+<rect x="570" y="115" width="360" height="52" rx="4" fill="#FFFFFF" stroke="#0B1838" stroke-width="1.2" stroke-dasharray="0"/>
+<text x="586" y="137" font-family="'Iowan Old Style','Palatino Linotype','Book Antiqua',Palatino,Georgia,'Times New Roman',serif" font-size="17" fill="#0B1838">(b) seru_shell</text>
+<text x="586" y="156" font-family="'Iowan Old Style','Palatino Linotype','Book Antiqua',Palatino,Georgia,'Times New Roman',serif" font-size="13.5" font-style="italic" fill="#5B6680">C99 · System V IPC</text>
+<path d="M570 141.0 C475 141.0 475 141.0 383 141.0" fill="none" stroke="#0B1838" stroke-width="1" opacity=".75" marker-end="url(#a)"/>
+<rect x="570" y="195" width="360" height="52" rx="4" fill="#FFFFFF" stroke="#0B1838" stroke-width="1.2" stroke-dasharray="0"/>
+<text x="586" y="217" font-family="'Iowan Old Style','Palatino Linotype','Book Antiqua',Palatino,Georgia,'Times New Roman',serif" font-size="17" fill="#0B1838">(c) Enigma on FPGA</text>
+<text x="586" y="236" font-family="'Iowan Old Style','Palatino Linotype','Book Antiqua',Palatino,Georgia,'Times New Roman',serif" font-size="13.5" font-style="italic" fill="#5B6680">Verilog · Zynq-7020</text>
+<path d="M570 221.0 C475 221.0 475 221.0 383 221.0" fill="none" stroke="#0B1838" stroke-width="1" opacity=".75" marker-end="url(#a)"/>
+<path d="M570 221.0 C475 221.0 475 301.0 383 301.0" fill="none" stroke="#0B1838" stroke-width="1" opacity=".75" marker-end="url(#a)"/>
+<rect x="570" y="275" width="360" height="52" rx="4" fill="#FFFFFF" stroke="#0B1838" stroke-width="1.2" stroke-dasharray="0"/>
+<text x="586" y="297" font-family="'Iowan Old Style','Palatino Linotype','Book Antiqua',Palatino,Georgia,'Times New Roman',serif" font-size="17" fill="#0B1838">(d) LoRa NB transceiver</text>
+<text x="586" y="316" font-family="'Iowan Old Style','Palatino Linotype','Book Antiqua',Palatino,Georgia,'Times New Roman',serif" font-size="13.5" font-style="italic" fill="#5B6680">KiCad · RF</text>
+<path d="M570 301.0 C475 301.0 475 301.0 383 301.0" fill="none" stroke="#0B1838" stroke-width="1" opacity=".75" marker-end="url(#a)"/>
+<line x1="40" y1="332" x2="40" y2="30" stroke="#0B1838" stroke-width="1" marker-end="url(#a)"/>
+<text x="31" y="181" font-family="'Iowan Old Style','Palatino Linotype','Book Antiqua',Palatino,Georgia,'Times New Roman',serif" font-size="13.5" font-style="italic" fill="#0B1838" transform="rotate(-90 31 181)" text-anchor="middle">abstraction</text>
+<text x="500.0" y="384" text-anchor="middle" font-family="'Iowan Old Style','Palatino Linotype','Book Antiqua',Palatino,Georgia,'Times New Roman',serif" font-size="15.5" fill="#1F2A44"><tspan font-weight="bold">Fig. 1.</tspan> Abstraction layers spanned by the selected works. Dashed gold box: in preparation.</text>
+</svg>
