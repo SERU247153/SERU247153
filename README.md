@@ -1,14 +1,6 @@
 <p align="center"><img src="./assets/masthead.svg" width="100%" alt="It Works on My Oscilloscope — SERU247153"></p>
 
-> ***Abstract***
->
-> ```text
-> SERU247153 · Mixed-Signal Undergraduate · Rev. 3 (3rd year)
-> FEATURES
->   ■ PCB / RF   LoRa narrow-band transceiver ............ done
->   ■ OS         seru_shell (fork · pipe · System V IPC) . done
->   ■ Edge AI    capstone, Edge AI × LoRa ................ sampling…
-> ```
+<p align="center"><img src="./assets/abstract.svg" width="100%" alt="Abstract: LoRa NB transceiver (done), seru_shell (done), Edge AI x LoRa (in progress)"></p>
 
 <p align="center"><img src="./assets/ornament.svg" width="60%"></p>
 
@@ -34,31 +26,15 @@
 
 ## III. Test Setup
 
-```text
-TEST SETUP                                              # what's on the desk
-  compute ..... Ryzen 7 7800X3D · RTX 4070 SUPER 12 GB   # DL training
-  server ...... OpenStack x86 VM · RHEL 9 · Fedora       # where seru_shell lives
-  bench ....... Tektronix TDS3054 · router · switch      # probe it, don't guess it
-  tools ....... gcc · KiCad · Vivado · LaTeX / TikZ
-```
+<p align="center"><img src="./assets/setup.svg" width="100%" alt="Test setup"></p>
 
 ## IV. Application Note
 
-```text
-AN-001 · How seru_shell was built
-  step 1  requirements  -> "shall" sentences (IEEE 29148 style)
-  step 2  flowcharts    -> drawn in TikZ, checked line by line against the code
-  step 3  commits       -> one small commit per stage, history kept
-  step 4  test          -> built and run on RHEL 9
-```
+<p align="center"><img src="./assets/appnote.svg" width="100%" alt="AN-001 How seru_shell was built"></p>
 
 ## V. Revision History
 
-| Rev | When | Change |
-|:-:|---|---|
-| 1 | earlier | (c) LoRa NB transceiver board |
-| 2 | 2026.12 | (b) seru_shell, this profile |
-| 3 | *planned* | (a) Edge AI × LoRa capstone |
+<p align="center"><img src="./assets/revisions.svg" width="100%" alt="Revision history"></p>
 
 <p align="center"><img src="./assets/ornament.svg" width="60%"></p>
 
