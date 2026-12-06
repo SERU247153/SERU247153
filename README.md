@@ -4,7 +4,7 @@
 
 ## SERU247153
 
-국립한밭대학교 정보통신공학과 · 기판부터 셸까지 직접 만드는 사람<br>
+Hanbat National University<br>
 <sub>납땜한 보드가 처음 깜빡이는 순간과 strace 첫 줄을 좋아합니다.</sub>
 
 <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white">
