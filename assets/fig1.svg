@@ -32,12 +32,12 @@
 <path d="M570 141.0 C475 141.0 475 141.0 383 141.0" fill="none" stroke="#0B1838" stroke-width="1" opacity=".75" marker-end="url(#a)"/>
 <rect x="570" y="195" width="360" height="52" rx="4" fill="#FFFFFF" stroke="#0B1838" stroke-width="1.2" stroke-dasharray="0"/>
 <text x="586" y="217" font-family="'Iowan Old Style','Palatino Linotype','Book Antiqua',Palatino,Georgia,'Times New Roman',serif" font-size="17" fill="#0B1838">(c) Enigma on FPGA</text>
-<text x="586" y="236" font-family="'Iowan Old Style','Palatino Linotype','Book Antiqua',Palatino,Georgia,'Times New Roman',serif" font-size="13.5" font-style="italic" fill="#5B6680">Verilog · Zynq-7020</text>
+<text x="586" y="236" font-family="'Iowan Old Style','Palatino Linotype','Book Antiqua',Palatino,Georgia,'Times New Roman',serif" font-size="13.5" font-style="italic" fill="#5B6680">Verilog · Zynq-7020 · board tested</text>
 <path d="M570 221.0 C475 221.0 475 221.0 383 221.0" fill="none" stroke="#0B1838" stroke-width="1" opacity=".75" marker-end="url(#a)"/>
 <path d="M570 221.0 C475 221.0 475 301.0 383 301.0" fill="none" stroke="#0B1838" stroke-width="1" opacity=".75" marker-end="url(#a)"/>
 <rect x="570" y="275" width="360" height="52" rx="4" fill="#FFFFFF" stroke="#0B1838" stroke-width="1.2" stroke-dasharray="0"/>
 <text x="586" y="297" font-family="'Iowan Old Style','Palatino Linotype','Book Antiqua',Palatino,Georgia,'Times New Roman',serif" font-size="17" fill="#0B1838">(d) LoRa NB transceiver</text>
-<text x="586" y="316" font-family="'Iowan Old Style','Palatino Linotype','Book Antiqua',Palatino,Georgia,'Times New Roman',serif" font-size="13.5" font-style="italic" fill="#5B6680">KiCad · RF</text>
+<text x="586" y="316" font-family="'Iowan Old Style','Palatino Linotype','Book Antiqua',Palatino,Georgia,'Times New Roman',serif" font-size="13.5" font-style="italic" fill="#5B6680">PCB · RF</text>
 <path d="M570 301.0 C475 301.0 475 301.0 383 301.0" fill="none" stroke="#0B1838" stroke-width="1" opacity=".75" marker-end="url(#a)"/>
 <line x1="40" y1="332" x2="40" y2="30" stroke="#0B1838" stroke-width="1" marker-end="url(#a)"/>
 <text x="31" y="181" font-family="'Iowan Old Style','Palatino Linotype','Book Antiqua',Palatino,Georgia,'Times New Roman',serif" font-size="13.5" font-style="italic" fill="#0B1838" transform="rotate(-90 31 181)" text-anchor="middle">abstraction</text>
