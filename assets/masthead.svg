@@ -14,8 +14,8 @@
 <text x="60" y="334" font-family="'Iowan Old Style','Palatino Linotype','Book Antiqua',Palatino,Georgia,'Times New Roman',serif" font-size="14" font-style="italic" fill="#4A5670"><tspan baseline-shift="super" font-size="10">1</tspan> Dept. of Information &amp; Telecommunication Engineering, Hanbat National University, Daejeon, Korea</text>
 <line x1="60" y1="362" x2="1140" y2="362" stroke="#C9CFDA" stroke-width="1"/>
 <text x="60" y="394" font-family="'Iowan Old Style','Palatino Linotype','Book Antiqua',Palatino,Georgia,'Times New Roman',serif" font-size="13" letter-spacing="2" fill="#7A8396">KEYWORDS</text>
-<text x="170" y="394" font-family="'Iowan Old Style','Palatino Linotype','Book Antiqua',Palatino,Georgia,'Times New Roman',serif" font-size="15" font-style="italic" fill="#0B1838">C · Verilog · FPGA · LoRa · PCB design · System V IPC · edge AI</text>
+<text x="170" y="394" font-family="'Iowan Old Style','Palatino Linotype','Book Antiqua',Palatino,Georgia,'Times New Roman',serif" font-size="15" font-style="italic" fill="#0B1838">C · LoRa · PCB design · System V IPC · edge AI</text>
 <text x="60" y="424" font-family="'Iowan Old Style','Palatino Linotype','Book Antiqua',Palatino,Georgia,'Times New Roman',serif" font-size="13" letter-spacing="2" fill="#7A8396">STATUS</text>
-<text x="170" y="424" font-family="'Iowan Old Style','Palatino Linotype','Book Antiqua',Palatino,Georgia,'Times New Roman',serif" font-size="15" fill="#0B1838">완료 2 · 동작 확인 1 · 졸업작품 준비 중</text>
+<text x="170" y="424" font-family="'Iowan Old Style','Palatino Linotype','Book Antiqua',Palatino,Georgia,'Times New Roman',serif" font-size="15" fill="#0B1838">완료 2 · 졸업작품 준비 중</text>
 <text x="1140" y="424" text-anchor="end" font-family="'Iowan Old Style','Palatino Linotype','Book Antiqua',Palatino,Georgia,'Times New Roman',serif" font-size="13" font-style="italic" fill="#7A8396">last updated 6 Dec 2026</text>
 </svg>

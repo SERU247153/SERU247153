@@ -6,7 +6,6 @@
 > SERU247153 · Mixed-Signal Undergraduate · Rev. 3 (3rd year)
 > FEATURES
 >   ■ PCB / RF   LoRa narrow-band transceiver ............ done
->   ■ FPGA       Enigma cipher on Zynq-7020 .............. board tested
 >   ■ OS         seru_shell (fork · pipe · System V IPC) . done
 >   ■ Edge AI    capstone, Edge AI × LoRa ................ sampling…
 > ```
@@ -21,39 +20,45 @@
 
 <p align="center"><img src="./assets/ornament.svg" width="60%"></p>
 
-## II. Projects
+## II. Functional Blocks
 
-<p align="center"><sub><b>TABLE I</b> &nbsp;·&nbsp; PROJECTS</sub></p>
+<p align="center"><sub><b>TABLE I</b> &nbsp;·&nbsp; BLOCK DESCRIPTION</sub></p>
 
-| | Project | Layer | 한 일 | Status |
-|:-:|---|:-:|---|:-:|
-| (a) | Edge AI × LoRa | L1, L4 | 졸업작품. 건설현장 자재를 엣지 노드에서 영상으로 계측하고 LoRa 로 보내는 시스템을 설계하고 있습니다. DINOv2 로 YOLO 를 학습하는 방법을 검토 중입니다 | 준비 중 |
-| (b) | [**seru_shell**](https://github.com/SERU247153/seru_shell) <sup>[1]</sup> | L3 | 시스템 프로그래밍 과제. `.myshell` 의 PATH 를 명령마다 읽어 순서대로 찾는 셸입니다. 파이프 · 리다이렉션과 System V 공유 메모리 · 세마포어도 넣었고, 함수 18개를 모두 순서도로 그렸습니다 | 완료 |
-| (c) | Enigma on FPGA <sup>[2]</sup> | L1, L2 | FPGA 실습 과제. Zynq-7020 보드에 에니그마 로직을 Verilog 로 구현하고 보드에서 동작을 확인했습니다. 키판 · 램프판 · 플러그보드도 직접 설계하고 있습니다 | 보드 동작 확인 |
-| (d) | LoRa NB Transceiver | L1 | 협대역 LoRa 송수신기 기판을 회로도부터 거버까지 직접 만들었습니다 | 완료 |
-
-<p align="center"><img src="./assets/ornament.svg" width="60%"></p>
-
-## III. Environment
-
-<p align="center"><sub><b>TABLE II</b> &nbsp;·&nbsp; WHAT I WORK WITH</sub></p>
-
-| Category | 사용하는 것 |
-|---|---|
-| PC | Ryzen 7 7800X3D, RTX 4070 SUPER 12 GB (딥러닝 학습용) |
-| Server | OpenStack 위 x86 VM, RHEL 9, Fedora |
-| 계측 · 네트워크 | 오실로스코프 Tektronix TDS3054, 라우터 · 스위치 |
-| Tools | Vivado, gcc, LaTeX / TikZ, KiCad |
+| Block | Layer | Description | I/O | Status |
+|---|:-:|---|---|:-:|
+| **(a) Edge AI × LoRa** | L1 · L3 | 졸업작품. 건설현장 자재를 엣지 노드에서 영상으로 계측해 LoRa 로 보냅니다. DINOv2 로 YOLO 학습하는 방법을 검토 중 | in: camera · out: LoRa | `sampling…` |
+| **(b) [seru_shell](https://github.com/SERU247153/seru_shell)** <sup>[1]</sup> | L2 | 시스템 프로그래밍 과제. `.myshell` 의 PATH 를 명령마다 다시 읽어 앞에서부터 찾는 미니 셸. 파이프 · 리다이렉션, System V shm · sem 으로 실행 실패 집계, 함수 18개 전부 순서도 | in: `stdin` · out: `fork` → `execv` | `done` |
+| **(c) LoRa NB Transceiver** | L1 | 협대역 LoRa 송수신기 기판을 회로도부터 거버까지 직접 만듦 | in: schematic · out: gerber | `done` |
 
 <p align="center"><img src="./assets/ornament.svg" width="60%"></p>
 
-## IV. What I Tried
+## III. Test Setup
 
-seru_shell 을 만들면서 요구사항을 "~해야 한다" 문장으로 정리하고, 순서도를 TikZ 로 직접 그려 코드와 한 줄씩 맞춰 봤습니다. 커밋도 단계마다 나눠서 만든 과정이 남도록 했습니다. 다음 프로젝트에서도 이렇게 해 볼 생각입니다.
+```text
+TEST SETUP                                              # what's on the desk
+  compute ..... Ryzen 7 7800X3D · RTX 4070 SUPER 12 GB   # DL training
+  server ...... OpenStack x86 VM · RHEL 9 · Fedora       # where seru_shell lives
+  bench ....... Tektronix TDS3054 · router · switch      # probe it, don't guess it
+  tools ....... gcc · KiCad · Vivado · LaTeX / TikZ
+```
 
-## V. Next
+## IV. Application Note
 
-졸업작품 (a) 를 혼자 끝까지 만들어 보는 것이 목표입니다. 새 프로젝트가 저장소로 올라가면 이 표도 같이 고치겠습니다.
+```text
+AN-001 · How seru_shell was built
+  step 1  requirements  -> "shall" sentences (IEEE 29148 style)
+  step 2  flowcharts    -> drawn in TikZ, checked line by line against the code
+  step 3  commits       -> one small commit per stage, history kept
+  step 4  test          -> built and run on RHEL 9
+```
+
+## V. Revision History
+
+| Rev | When | Change |
+|:-:|---|---|
+| 1 | earlier | (c) LoRa NB transceiver board |
+| 2 | 2026.12 | (b) seru_shell, this profile |
+| 3 | *planned* | (a) Edge AI × LoRa capstone |
 
 <p align="center"><img src="./assets/ornament.svg" width="60%"></p>
 
@@ -61,7 +66,6 @@ seru_shell 을 만들면서 요구사항을 "~해야 한다" 문장으로 정리
 
 **References**
 
-[1] SERU247153, "seru_shell," GitHub repository, 2026. https://github.com/SERU247153/seru_shell <br>
-[2] SERU247153, "Enigma on FPGA," FPGA 실습 과제, 국립한밭대학교, 2026 (비공개).
+[1] SERU247153, "seru_shell," GitHub repository, 2026. https://github.com/SERU247153/seru_shell
 
 </sub>
