@@ -17,7 +17,7 @@
 | Block | Layer | Description | I/O | Status |
 |---|:-:|---|---|:-:|
 | **(a) Edge AI × LoRa** | L1 · L3 | 졸업작품 · 건설현장 자재를 엣지 노드 영상으로 계측, LoRa 로 전송 · DINOv2 기반 YOLO 학습 검토 중 | in: camera · out: LoRa | `sampling…` |
-| **(b) [seru_shell](https://github.com/SERU247153/seru_shell)** <sup>[1]</sup> | L2 | 시스템 프로그래밍 과제 · `.myshell` 의 PATH 를 명령마다 다시 읽어 앞에서부터 찾는 미니 셸 · 파이프 · 리다이렉션, System V shm · sem 으로 실행 실패 집계 | in: `stdin` · out: `fork` → `execv` | `done` |
+| **(b) [seru_shell](https://github.com/SERU247153/seru_shell)** <sup>[1]</sup> | L2 | Shell 의 PATH 를 명령마다 다시 읽어 앞에서부터 찾는 미니 셸 · 파이프 · 리다이렉션, System V shm · sem 으로 실행 실패 집계 | in: `stdin` · out: `fork` → `execv` | `done` |
 | **(c) LoRa NB Transceiver** | L1 | 협대역 LoRa 송수신기 기판 · 회로도부터 거버까지 직접 설계 · 제작 | in: schematic · out: gerber | `done` |
 
 ## III. Test Setup
